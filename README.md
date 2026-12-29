@@ -15,9 +15,8 @@ and keeps it enabled, even after the mouse is unplugged and plugged in again.
 
 > [!IMPORTANT]
 > **Using [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)?** This note is for you.
-> ClickFix was developed on a 2015 iMac running macOS Sequoia installed with OpenCore Legacy Patcher, a system
-> that Apple does not officially offer for that model. If the right side of your wired Apple Mouse performs a normal click,
-> ClickFix was made for this case. Other Mac models and OpenCore Legacy Patcher versions have not been tested.
+> ClickFix was made for computers running OpenCore Legacy Patcher on which the right button of the wired
+> Apple Mouse does not work: the right side performs a normal click instead of a secondary click.
 
 > [!NOTE]
 > The app's interface is currently not in English. Menu and window labels are translated below.
