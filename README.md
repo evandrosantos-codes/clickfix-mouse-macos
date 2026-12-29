@@ -119,7 +119,7 @@ right click not working · right button · secondary click fix
 
 ## Author
 
-**Evandro Santos** (@nanostudio).
+**Evandro Santos**.
 
 ## License
 
