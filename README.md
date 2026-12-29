@@ -1,86 +1,91 @@
 <div align="justify">
 
-<p align="center"><img src="docs/icone.png" width="128" alt="Ícone do ClickFix"></p>
+<p align="center"><img src="docs/icone.png" width="128" alt="ClickFix icon"></p>
 
-# ClickFix: clique direito no Apple Mouse com fio (OpenCore Legacy Patcher)
+# ClickFix: right click on the wired Apple Mouse (OpenCore Legacy Patcher)
 
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
-[![Intel x86_64](https://img.shields.io/badge/arquitetura-Intel%20x86__64-0071C5)](#download-e-instalação)
+[![Intel x86_64](https://img.shields.io/badge/arch-Intel%20x86__64-0071C5)](#download-and-installation)
 [![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://www.swift.org)
-[![Versão 1.0](https://img.shields.io/badge/vers%C3%A3o-1.0-d5333b)](#download-e-instalação)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f)](LICENSE)
+[![Version 1.0](https://img.shields.io/badge/version-1.0-d5333b)](#download-and-installation)
+[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 
-Aplicativo de barra de menus para macOS que ativa o **clique secundário no lado direito do Apple Mouse com fio**
-(Mighty Mouse) e o mantém ativo, mesmo depois de o mouse ser desconectado e conectado outra vez.
+A macOS menu bar app that enables **secondary click on the right side of the wired Apple Mouse** (Mighty Mouse)
+and keeps it enabled, even after the mouse is unplugged and plugged in again.
 
 > [!IMPORTANT]
-> **Usa o [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)?** Este aviso é para você.
-> O ClickFix foi desenvolvido em um iMac 2015 com macOS Sequoia instalado pelo OpenCore Legacy Patcher, um sistema
-> que a Apple não oferece oficialmente para esse modelo. Se o lado direito do seu Apple Mouse com fio faz o clique comum,
-> o ClickFix foi feito para esse caso. Outros modelos de Mac e versões do OpenCore Legacy Patcher não foram testados.
+> **Using [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)?** This note is for you.
+> ClickFix was developed on a 2015 iMac running macOS Sequoia installed with OpenCore Legacy Patcher, a system
+> that Apple does not officially offer for that model. If the right side of your wired Apple Mouse performs a normal click,
+> ClickFix was made for this case. Other Mac models and OpenCore Legacy Patcher versions have not been tested.
 
-## Sumário
+> [!NOTE]
+> The app's interface is in Portuguese. Menu and window labels appear below as they are shown, with their meaning.
 
-- [O problema](#o-problema)
-- [Como o ClickFix resolve](#como-o-clickfix-resolve)
-- [Download e instalação](#download-e-instalação)
-- [Uso](#uso)
-- [Compilar pelo código](#compilar-pelo-código)
-- [Arquitetura](#arquitetura)
-- [Limitações](#limitações)
-- [Autor](#autor)
-- [Licença](#licença)
+## Contents
 
-## O problema
+- [The problem](#the-problem)
+- [How ClickFix solves it](#how-clickfix-solves-it)
+- [Download and installation](#download-and-installation)
+- [Usage](#usage)
+- [Building from source](#building-from-source)
+- [Architecture](#architecture)
+- [Limitations](#limitations)
+- [Author](#author)
+- [License](#license)
 
-No Apple Mouse com fio, o botão direito pode fazer o mesmo clique do esquerdo, e o macOS volta ao ajuste que
-tem guardado quando o mouse é reconectado. Sem o clique secundário, os menus de contexto ficam inacessíveis pelo mouse.
+## The problem
 
-## Como o ClickFix resolve
+On the wired Apple Mouse, the right button may perform the same click as the left one, and macOS goes back to its
+saved setting when the mouse is reconnected. Without secondary click, context menus cannot be reached with the mouse.
 
-O mouse é atendido por um driver da própria Apple (classe `AppleHIDMouse`), que distribui a função dos botões
-dentro do kernel, antes de qualquer aplicativo receber o clique. Em vez de interceptar eventos, o ClickFix muda
-a função do lado direito (`Button2`) diretamente nesse driver.
+## How ClickFix solves it
 
-- **Aplica e confere:** grava o valor e lê de volta para confirmar que o mouse aceitou.
-- **Reaplica sozinho:** verifica a cada 3 segundos, o que cobre a reconexão do cabo.
-- **Não intercepta cliques:** não monitora o que você faz e não usa a permissão de Acessibilidade.
-- **Desfaz ao sair:** o mouse volta ao ajuste do macOS.
+The mouse is handled by Apple's own driver (class `AppleHIDMouse`), which assigns the button functions inside the
+kernel, before any app receives the click. Instead of intercepting events, ClickFix changes the function of the
+right side (`Button2`) directly in that driver.
+
+- **Applies and verifies:** writes the value and reads it back to confirm that the mouse accepted it.
+- **Reapplies automatically:** checks every 3 seconds, which covers reconnecting the cable.
+- **Does not intercept clicks:** it does not monitor what you do and does not use the Accessibility permission.
+- **Reverts on quit:** the mouse goes back to the macOS setting.
 
 ```mermaid
 flowchart LR
-    U[Menu ou Ajustes] --> M[AppModel]
-    T((A cada 3 s)) --> M
+    U[Menu or Settings] --> M[AppModel]
+    T((Every 3 s)) --> M
     M --> D[MouseDriver]
-    D -->|IOKit: Button2| K[AppleHIDMouse<br/>driver no kernel]
+    D -->|IOKit: Button2| K[AppleHIDMouse<br/>kernel driver]
 ```
 
-## Download e instalação
+<a id="download-e-instalação"></a>
 
-| Sistema | Arquivo |
+## Download and installation
+
+| System | File |
 |---|---|
-| macOS 15 ou mais novo, processador Intel | [**ClickFix.dmg**](https://github.com/evandrosantos-codes/clickfix-mouse-macos/raw/main/executaveis/ClickFix.dmg) (0,5 MB) |
+| macOS 15 or later, Intel processor | [**ClickFix.dmg**](https://github.com/evandrosantos-codes/clickfix-mouse-macos/raw/main/executaveis/ClickFix.dmg) (0.5 MB) |
 
-1. Abra o `ClickFix.dmg` e arraste o **ClickFix** para a pasta **Aplicativos**.
-2. Abra o ClickFix. A assinatura é local, sem certificado pago da Apple, então o macOS pode bloquear a primeira
-   abertura. Nesse caso, vá em **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim**.
-3. Na janela que aparece, ligue **Abrir com o Mac** se quiser que ele inicie junto com o computador.
+1. Open `ClickFix.dmg` and drag **ClickFix** to the **Applications** folder.
+2. Open ClickFix. It is signed locally, without a paid Apple certificate, so macOS may block the first launch.
+   In that case, go to **System Settings → Privacy & Security → Open Anyway**.
+3. In the window that appears, turn on **Abrir com o Mac** (Open at Login) if you want it to start with your computer.
 
-## Uso
+## Usage
 
-O ClickFix fica na barra de menus, sem ícone no Dock. O ícone de mouse preenchido indica que está ligado.
+ClickFix lives in the menu bar, with no Dock icon. A filled mouse icon means it is on.
 
-| Item | Função |
+| Item | Function |
 |---|---|
-| Clique secundário no lado direito | Liga ou desliga. Desligado, os dois lados fazem o clique comum |
-| Ajustes… | Abre a janela com o estado do mouse e a opção **Abrir com o Mac** |
-| Sair do ClickFix | Encerra e devolve o mouse ao ajuste do macOS |
+| Clique secundário no lado direito (Secondary click on the right side) | Turns it on or off. When off, both sides perform a normal click |
+| Ajustes… (Settings) | Opens the window with the mouse status and the **Abrir com o Mac** (Open at Login) option |
+| Sair do ClickFix (Quit ClickFix) | Quits and restores the macOS mouse setting |
 
-Na primeira execução a janela abre sozinha. Depois, abra o aplicativo de novo ou use **Ajustes…**.
+On first run the window opens by itself. Later, open the app again or use **Ajustes…**.
 
-## Compilar pelo código
+## Building from source
 
-Bastam as Command Line Tools (`xcode-select --install`), sem o Xcode completo.
+The Command Line Tools are enough (`xcode-select --install`), without the full Xcode.
 
 ```bash
 git clone https://github.com/evandrosantos-codes/clickfix-mouse-macos.git
@@ -88,38 +93,36 @@ cd clickfix-mouse-macos
 ./build.sh
 ```
 
-O script compila para a arquitetura do próprio Mac, gera o ícone, assina o aplicativo e cria o `ClickFix.dmg`.
+The script builds for your Mac's own architecture, generates the icon, signs the app and creates `ClickFix.dmg`.
 
-## Arquitetura
+## Architecture
 
-| Arquivo | Responsabilidade |
+| File | Responsibility |
 |---|---|
-| `Sources/main.swift` | Ícone na barra de menus, menu e janela |
-| `Sources/AppModel.swift` | Estado, reaplicação periódica e abertura com o Mac (`SMAppService`) |
-| `Sources/MouseDriver.swift` | Leitura e escrita no driver pelo IOKit |
-| `Sources/SettingsView.swift` | Janela de ajustes em SwiftUI |
-| `Resources/` | `Info.plist` e gerador do ícone |
-| `build.sh` | Compilação, assinatura e criação do `.dmg` |
+| `Sources/main.swift` | Menu bar icon, menu and window |
+| `Sources/AppModel.swift` | State, periodic reapplication and open at login (`SMAppService`) |
+| `Sources/MouseDriver.swift` | Reading and writing to the driver through IOKit |
+| `Sources/SettingsView.swift` | Settings window in SwiftUI |
+| `Resources/` | `Info.plist` and icon generator |
+| `build.sh` | Build, signing and `.dmg` creation |
 
-## Limitações
+## Limitations
 
-- Funciona com mouses atendidos pelo driver `AppleHIDMouse`, como o Apple Mouse com fio. Não se aplica ao Magic Mouse nem a mouses de outras marcas.
-- O `.dmg` publicado é para Macs Intel. Em Apple Silicon é preciso compilar pelo código, e essa combinação não foi testada.
-- Depende de um comportamento interno do driver da Apple, que pode mudar em versões futuras do macOS.
+- Works with mice handled by the `AppleHIDMouse` driver, such as the wired Apple Mouse. It does not apply to the Magic Mouse or other brands.
+- The published `.dmg` is for Intel Macs. On Apple Silicon you need to build from source, and that combination has not been tested.
+- It depends on internal behavior of Apple's driver, which may change in future macOS versions.
 
-## Palavras-chave
+## Keywords
 
-OpenCore Legacy Patcher · OpenCore-Patcher · OCLP · macOS Sequoia em Mac antigo · iMac 2015 · Apple Mouse com fio · Mighty Mouse ·
-clique direito não funciona · botão direito · clique secundário
+OpenCore Legacy Patcher · OpenCore-Patcher · OCLP · macOS Sequoia on old Mac · iMac 2015 · wired Apple Mouse · Mighty Mouse ·
+right click not working · right button · secondary click fix
 
-**In English:** right click not working on wired Apple Mouse (Mighty Mouse) · secondary click fix · macOS Sequoia · OpenCore Legacy Patcher (OCLP).
-
-## Autor
+## Author
 
 **Evandro Santos** (@nanostudio).
 
-## Licença
+## License
 
-Distribuído sob a licença [MIT](LICENSE): uso, modificação e distribuição livres, mantendo o crédito ao autor.
+Distributed under the [MIT](LICENSE) license: free use, modification and distribution, keeping credit to the author.
 
 </div>
