@@ -6,9 +6,14 @@
 
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![Intel x86_64](https://img.shields.io/badge/arch-Intel%20x86__64-0071C5)](#download-and-installation)
-[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://www.swift.org)
+[![OpenCore Legacy Patcher](https://img.shields.io/badge/OpenCore%20Legacy%20Patcher-compatible-8A2BE2)](https://github.com/dortania/OpenCore-Legacy-Patcher)
+[![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
+[![IOKit](https://img.shields.io/badge/IOKit-555555?logo=apple&logoColor=white)](https://developer.apple.com/documentation/iokit)
+
 [![Version 1.0](https://img.shields.io/badge/version-1.0-d5333b)](#download-and-installation)
-[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![Last update](https://img.shields.io/github/last-commit/evandrosantos-codes/clickfix-mouse-macos?label=updated)](https://github.com/evandrosantos-codes/clickfix-mouse-macos/commits/main)
+[![License](https://img.shields.io/github/license/evandrosantos-codes/clickfix-mouse-macos?label=license)](LICENSE)
 
 A macOS menu bar app that enables **secondary click on the right side of the wired Apple Mouse** (Mighty Mouse)
 and keeps it enabled, even after the mouse is unplugged and plugged in again.
