@@ -2,10 +2,10 @@
 
 # ClickFix
 
-![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)
-![Intel x86_64](https://img.shields.io/badge/arquitetura-Intel%20x86__64-0071C5)
-![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
-![Versão 1.0](https://img.shields.io/badge/vers%C3%A3o-1.0-d5333b)
+[![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
+[![Intel x86_64](https://img.shields.io/badge/arquitetura-Intel%20x86__64-0071C5)](#download-e-instalação)
+[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://www.swift.org)
+[![Versão 1.0](https://img.shields.io/badge/vers%C3%A3o-1.0-d5333b)](#download-e-instalação)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f)](LICENSE)
 
 Aplicativo de barra de menus para macOS que ativa o **clique secundário no lado direito do Apple Mouse com fio**
