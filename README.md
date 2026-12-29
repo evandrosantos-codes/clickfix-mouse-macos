@@ -11,6 +11,12 @@
 Aplicativo de barra de menus para macOS que ativa o **clique secundário no lado direito do Apple Mouse com fio**
 (Mighty Mouse) e o mantém ativo, mesmo depois de o mouse ser desconectado e conectado outra vez.
 
+> [!IMPORTANT]
+> **Usa o [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)?** Este aviso é para você.
+> O ClickFix foi desenvolvido em um iMac 2015 com macOS Sequoia instalado pelo OpenCore Legacy Patcher, um sistema
+> que a Apple não oferece oficialmente para esse modelo. Se o lado direito do seu Apple Mouse com fio faz o clique comum,
+> o ClickFix foi feito para esse caso. Outros modelos de Mac e versões do OpenCore Legacy Patcher não foram testados.
+
 ## Sumário
 
 - [O problema](#o-problema)
