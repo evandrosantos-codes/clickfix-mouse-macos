@@ -116,10 +116,6 @@ The script builds for your Mac's own architecture, generates the icon, signs the
 OpenCore Legacy Patcher · OpenCore-Patcher · OCLP · macOS Sequoia on old Mac · iMac 2015 · wired Apple Mouse · Mighty Mouse ·
 right click not working · right button · secondary click fix
 
-## Author
-
-**Evandro Santos**.
-
 ## License
 
 Distributed under the [MIT](LICENSE) license: free use, modification and distribution, keeping credit to the author.
