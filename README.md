@@ -20,7 +20,7 @@ and keeps it enabled, even after the mouse is unplugged and plugged in again.
 > ClickFix was made for this case. Other Mac models and OpenCore Legacy Patcher versions have not been tested.
 
 > [!NOTE]
-> The app's interface is in Portuguese. Menu and window labels appear below as they are shown, with their meaning.
+> The app's interface is currently not in English. Menu and window labels are translated below.
 
 ## Contents
 
@@ -69,7 +69,7 @@ flowchart LR
 1. Open `ClickFix.dmg` and drag **ClickFix** to the **Applications** folder.
 2. Open ClickFix. It is signed locally, without a paid Apple certificate, so macOS may block the first launch.
    In that case, go to **System Settings → Privacy & Security → Open Anyway**.
-3. In the window that appears, turn on **Abrir com o Mac** (Open at Login) if you want it to start with your computer.
+3. In the window that appears, turn on **Open at Login** if you want it to start with your computer.
 
 ## Usage
 
@@ -77,11 +77,11 @@ ClickFix lives in the menu bar, with no Dock icon. A filled mouse icon means it 
 
 | Item | Function |
 |---|---|
-| Clique secundário no lado direito (Secondary click on the right side) | Turns it on or off. When off, both sides perform a normal click |
-| Ajustes… (Settings) | Opens the window with the mouse status and the **Abrir com o Mac** (Open at Login) option |
-| Sair do ClickFix (Quit ClickFix) | Quits and restores the macOS mouse setting |
+| Secondary click on the right side | Turns it on or off. When off, both sides perform a normal click |
+| Settings… | Opens the window with the mouse status and the **Open at Login** option |
+| Quit ClickFix | Quits and restores the macOS mouse setting |
 
-On first run the window opens by itself. Later, open the app again or use **Ajustes…**.
+On first run the window opens by itself. Later, open the app again or use **Settings…**.
 
 ## Building from source
 
