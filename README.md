@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icone.png" width="128" alt="Ícone do ClickFix"></p>
 
-# ClickFix
+# ClickFix: clique direito no Apple Mouse com fio (OpenCore Legacy Patcher)
 
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![Intel x86_64](https://img.shields.io/badge/arquitetura-Intel%20x86__64-0071C5)](#download-e-instalação)
@@ -104,6 +104,13 @@ O script compila para a arquitetura do próprio Mac, gera o ícone, assina o apl
 - Funciona com mouses atendidos pelo driver `AppleHIDMouse`, como o Apple Mouse com fio. Não se aplica ao Magic Mouse nem a mouses de outras marcas.
 - O `.dmg` publicado é para Macs Intel. Em Apple Silicon é preciso compilar pelo código, e essa combinação não foi testada.
 - Depende de um comportamento interno do driver da Apple, que pode mudar em versões futuras do macOS.
+
+## Palavras-chave
+
+OpenCore Legacy Patcher · OpenCore-Patcher · OCLP · macOS Sequoia em Mac antigo · iMac 2015 · Apple Mouse com fio · Mighty Mouse ·
+clique direito não funciona · botão direito · clique secundário
+
+**In English:** right click not working on wired Apple Mouse (Mighty Mouse) · secondary click fix · macOS Sequoia · OpenCore Legacy Patcher (OCLP).
 
 ## Autor
 
