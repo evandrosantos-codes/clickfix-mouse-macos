@@ -13,12 +13,12 @@
 A macOS menu bar app that enables **secondary click on the right side of the wired Apple Mouse** (Mighty Mouse)
 and keeps it enabled, even after the mouse is unplugged and plugged in again.
 
-> [!IMPORTANT]
+> !IMPORTANT
 > **Using [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)?** This note is for you.
 > ClickFix was made for computers running OpenCore Legacy Patcher on which the right button of the wired
 > Apple Mouse does not work: the right side performs a normal click instead of a secondary click.
 
-> [!NOTE]
+> !NOTE
 > The app's interface is currently not in English. Menu and window labels are translated below.
 
 ## Contents
