@@ -1,3 +1,5 @@
+<div align="justify">
+
 <p align="center"><img src="docs/icone.png" width="128" alt="Ícone do ClickFix"></p>
 
 # ClickFix: clique direito no Apple Mouse com fio (OpenCore Legacy Patcher)
@@ -119,3 +121,5 @@ clique direito não funciona · botão direito · clique secundário
 ## Licença
 
 Distribuído sob a licença [MIT](LICENSE): uso, modificação e distribuição livres, mantendo o crédito ao autor.
+
+</div>
