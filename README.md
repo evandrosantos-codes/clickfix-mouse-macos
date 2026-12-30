@@ -13,6 +13,7 @@
 [![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
+[![Tests](https://img.shields.io/github/actions/workflow/status/evandrosantos-codes/clickfix-mouse-macos/tests.yml?label=tests)](https://github.com/evandrosantos-codes/clickfix-mouse-macos/actions/workflows/tests.yml)
 [![Version 1.0](https://img.shields.io/badge/version-1.0-d5333b)](#download-and-installation)
 
 A macOS menu bar app that enables **secondary click on the right side of the wired Apple Mouse** (Mighty Mouse)

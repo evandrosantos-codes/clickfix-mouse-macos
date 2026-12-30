@@ -2,7 +2,7 @@
 # Compila o ClickFix só com as Command Line Tools e gera ClickFix.dmg.
 set -euo pipefail
 cd "$(dirname "$0")"
-export DEVELOPER_DIR=/Library/Developer/CommandLineTools
+export DEVELOPER_DIR="${DEVELOPER_DIR:-/Library/Developer/CommandLineTools}"
 
 APP=build/ClickFix.app
 rm -rf build
