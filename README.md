@@ -69,7 +69,7 @@ flowchart LR
 
 | System | File |
 |---|---|
-| macOS 15 or later, Intel processor | [**ClickFix.dmg**](https://github.com/evandrosantos-codes/clickfix-mouse-macos/raw/main/executaveis/ClickFix.dmg) (0.5 MB) |
+| macOS 15 or later, Intel processor | [**ClickFix.dmg**](https://github.com/evandrosantos-codes/clickfix-mouse-macos/releases/latest/download/ClickFix.dmg) (0.5 MB) |
 
 1. Open `ClickFix.dmg` and drag **ClickFix** to the **Applications** folder.
 2. Open ClickFix. It is signed locally, without a paid Apple certificate, so macOS may block the first launch.

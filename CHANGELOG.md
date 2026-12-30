@@ -5,6 +5,7 @@ Versions follow the `vMAJOR.MINOR.PATCH` format.
 ## Unreleased
 
 - Automated self-test and build on every push.
+- The disk image is now distributed only in Releases.
 
 ## v1.0.0 - 2026-12-30
 
