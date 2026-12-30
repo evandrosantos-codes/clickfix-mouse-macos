@@ -7,7 +7,7 @@
 [![Intel x86_64](https://img.shields.io/badge/arch-Intel%20x86__64-0071C5)](#download-and-installation)
 [![IOKit](https://img.shields.io/badge/IOKit-555555?logo=apple&logoColor=white)](https://developer.apple.com/documentation/iokit)
 [![Last update](https://img.shields.io/github/last-commit/evandrosantos-codes/clickfix-mouse-macos?label=updated)](https://github.com/evandrosantos-codes/clickfix-mouse-macos/commits/main)
-[![License](https://img.shields.io/github/license/evandrosantos-codes/clickfix-mouse-macos?label=license)](LICENSE)
+[![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](LICENSE)
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![OpenCore Legacy Patcher](https://img.shields.io/badge/OpenCore%20Legacy%20Patcher-compatible-8A2BE2)](https://github.com/dortania/OpenCore-Legacy-Patcher)
 [![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -123,6 +123,6 @@ right click not working · right button · secondary click fix
 
 ## License
 
-Distributed under the [MIT](LICENSE) license: free use, modification and distribution, keeping credit to the author.
+Copyright (c) 2026 Evandro Santos. All rights reserved. See the terms in [LICENSE](LICENSE).
 
 </div>
